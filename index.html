@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free B2B, Ecommerce, Domain & AI Developer Micro-Tools | Velox Tools</title>
+  <meta name="description" content="Fast, privacy-first browser utilities for email list cleaning, Shopify profit & ROAS calculation, domain name generation, JSON/CSV/Markdown conversion, llms.txt creation, and SaaS MRR modeling." />
+  <link rel="canonical" href="https://noga1694tf-cmd.github.io/velox-tools/" />
+  <meta property="og:title" content="Free B2B, Ecommerce, Domain & AI Developer Micro-Tools | Velox Tools" />
+  <meta property="og:description" content="Fast, privacy-first browser utilities for email list cleaning, Shopify profit & ROAS calculation, domain name generation, JSON/CSV/Markdown conversion, llms.txt creation, and SaaS MRR modeling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://noga1694tf-cmd.github.io/velox-tools/" />
+  <style>
+:root {
+  --bg: #070b14;
+  --surface: #0f172a;
+  --surface2: #162036;
+  --border: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent2: #10b981;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+  border-bottom: 1px solid var(--border); background: rgba(7,11,20,.9);
+  position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 10;
+}
+.nav-inner {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.brand { font-weight: 800; font-size: 1.1rem; color: #fff; letter-spacing: -.02em; }
+.brand span { color: var(--accent2); }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: .92rem; }
+.nav-links a { color: var(--muted); }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 10px; color: #fff; }
+.sub { color: var(--muted); font-size: 1.02rem; margin: 0 0 26px; max-width: 760px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+}
+.card h2, .card h3 { margin-top: 0; color: #fff; }
+.badge {
+  display: inline-block; font-size: .74rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .05em; padding: 4px 9px; border-radius: 999px;
+  background: rgba(56,189,248,.12); color: var(--accent); margin-bottom: 10px;
+}
+.badge.green { background: rgba(16,185,129,.14); color: var(--accent2); }
+label { display: block; font-size: .88rem; color: var(--muted); margin: 12px 0 6px; font-weight: 600; }
+input, textarea, select {
+  width: 100%; background: var(--surface2); border: 1px solid var(--border);
+  color: #fff; border-radius: 10px; padding: 10px 12px; font: inherit;
+}
+textarea { min-height: 140px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9rem; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #03111c; font-weight: 700; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: .95rem; margin-top: 14px;
+}
+.btn.secondary {
+  background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+}
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 18px; }
+.kpi {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+}
+.kpi .k-label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.kpi .k-val { font-size: 1.45rem; font-weight: 800; color: #fff; margin-top: 4px; }
+.kpi .k-val.pos { color: var(--accent2); }
+.kpi .k-val.neg { color: #f87171; }
+.cta-box {
+  margin-top: 26px; padding: 20px 22px; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(56,189,248,.12), rgba(16,185,129,.12));
+  border: 1px solid rgba(56,189,248,.35); display: flex; justify-content: space-between;
+  align-items: center; gap: 18px; flex-wrap: wrap;
+}
+.cta-box p { margin: 4px 0 0; color: var(--muted); font-size: .93rem; }
+pre {
+  background: #04070e; border: 1px solid var(--border); border-radius: 10px;
+  padding: 14px; overflow-x: auto; font-size: .86rem; color: #cbd5e1;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chip {
+  padding: 6px 11px; border-radius: 999px; background: var(--surface2);
+  border: 1px solid var(--border); font-size: .85rem; color: var(--text);
+}
+footer {
+  border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem;
+  padding: 26px 20px; text-align: center;
+}
+</style>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Velox Tools","url":"https://noga1694tf-cmd.github.io/velox-tools"}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">Velox<span>Tools</span></a>
+      <nav class="nav-links">
+        <a href="./email-list-cleaner.html">Email Cleaner</a>
+        <a href="./shopify-profit-calculator.html">Shopify Profit</a>
+        <a href="./domain-name-generator.html">Domain Generator</a>
+        <a href="./json-csv-markdown-converter.html">JSON / CSV / MD</a>
+        <a href="./llms-txt-generator.html">llms.txt</a>
+        <a href="./saas-mrr-calculator.html">SaaS MRR</a>
+        <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Bulk APIs ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+      <span class="badge green">100% Free · Instant · Zero Signup</span>
+      <h1>Fast Browser Utilities for Growth, Ecommerce &amp; AI Builders</h1>
+      <p class="sub">Every tool runs locally in your browser with zero tracking. Need to run these workflows at scale on thousands of websites, stores, or domains? Connect directly to our zero-browser cloud APIs.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">Lead Gen</span>
+          <h3><a href="./email-list-cleaner.html">Email List Cleaner &amp; Lead Scorer</a></h3>
+          <p class="sub" style="margin-bottom:0">Paste messy text or CSVs to extract, deduplicate, remove disposable emails, and separate business vs. free providers.</p>
+        </div>
+        <div class="card">
+          <span class="badge green">Ecommerce</span>
+          <h3><a href="./shopify-profit-calculator.html">Shopify Profit, ROAS &amp; CPA Calculator</a></h3>
+          <p class="sub" style="margin-bottom:0">Calculate true net profit, Shopify payment fees, break-even ROAS, and max CPA across 12 ecommerce niches.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Domains</span>
+          <h3><a href="./domain-name-generator.html">Brand Domain &amp; Bulk TLD Generator</a></h3>
+          <p class="sub" style="margin-bottom:0">Combine keywords, prefixes, suffixes, and top TLDs (.com, .ai, .io, .dev) with 1-click RDAP check payloads.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Data &amp; AI</span>
+          <h3><a href="./json-csv-markdown-converter.html">JSON ↔ CSV ↔ Markdown Table Converter</a></h3>
+          <p class="sub" style="margin-bottom:0">Convert structured API responses into CSV spreadsheets or clean LLM-ready Markdown tables instantly.</p>
+        </div>
+        <div class="card">
+          <span class="badge green">AI SEO / GEO</span>
+          <h3><a href="./llms-txt-generator.html">AI llms.txt &amp; robots.txt Generator</a></h3>
+          <p class="sub" style="margin-bottom:0">Generate a standards-compliant <code>llms.txt</code> file so ChatGPT, Claude, and Perplexity index your docs cleanly.</p>
+        </div>
+        <div class="card">
+          <span class="badge">SaaS Finance</span>
+          <h3><a href="./saas-mrr-calculator.html">SaaS MRR, Churn &amp; LTV Calculator</a></h3>
+          <p class="sub" style="margin-bottom:0">Project 12-month recurring revenue, churn drag, LTV/CAC ratio, and API gross margins in seconds.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:26px">
+        <h2>Shopify Profit Calculators by Ecommerce Niche</h2>
+        <div class="chips">
+          <a class="chip" href="./shopify-profit-calculator-dropshipping.html">Dropshipping</a><a class="chip" href="./shopify-profit-calculator-apparel.html">Apparel & Streetwear</a><a class="chip" href="./shopify-profit-calculator-beauty-skincare.html">Beauty & Skincare</a><a class="chip" href="./shopify-profit-calculator-supplements.html">Supplements & Wellness</a><a class="chip" href="./shopify-profit-calculator-pets.html">Pet Products & Accessories</a><a class="chip" href="./shopify-profit-calculator-jewelry.html">Jewelry & Watches</a><a class="chip" href="./shopify-profit-calculator-home-decor.html">Home Decor & Lighting</a><a class="chip" href="./shopify-profit-calculator-fitness.html">Fitness Gear & Equipment</a><a class="chip" href="./shopify-profit-calculator-electronics.html">Consumer Tech & Gadgets</a><a class="chip" href="./shopify-profit-calculator-print-on-demand.html">Print on Demand (POD)</a><a class="chip" href="./shopify-profit-calculator-coffee-food.html">Specialty Coffee & DTC Food</a><a class="chip" href="./shopify-profit-calculator-digital-products.html">Digital Products & Templates</a>
+        </div>
+      </div>
+
+      <div class="cta-box">
+        <div>
+          <strong>Need Bulk Cloud Automation (n8n, Make &amp; MCP Agents)?</strong>
+          <p>Run our 5 zero-browser Apify Actors for MX email enrichment, Shopify bestsellers, RDAP WHOIS, PDF-to-Markdown, and Podcast host leads from $1.50 / 1,000 items.</p>
+        </div>
+        <a class="btn" style="margin-top:0" href="https://apify.com/velox_labs" target="_blank" rel="noopener">Explore Velox Labs on Apify ↗</a>
+      </div>
+    
+  </main>
+  <footer>
+    Built by <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Velox Labs</a> · 100% browser-side free utilities · Need bulk cloud automation? Explore our <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Apify Actors &amp; MCP Suite</a>.
+  </footer>
+</body>
+</html>

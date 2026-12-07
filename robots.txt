@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noga1694tf-cmd.github.io/velox-tools/sitemap.xml

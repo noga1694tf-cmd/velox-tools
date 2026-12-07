@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Print on Demand (POD) Profit Margin, ROAS & Break-Even CPA Calculator | Velox Tools</title>
+  <meta name="description" content="Free Shopify Print on Demand (POD) profit calculator: model net profit per order, Shopify payment fees, break-even ROAS, and max CPA using Print on Demand (POD) benchmarks." />
+  <link rel="canonical" href="https://noga1694tf-cmd.github.io/velox-tools/shopify-profit-calculator-print-on-demand.html" />
+  <meta property="og:title" content="Shopify Print on Demand (POD) Profit Margin, ROAS & Break-Even CPA Calculator | Velox Tools" />
+  <meta property="og:description" content="Free Shopify Print on Demand (POD) profit calculator: model net profit per order, Shopify payment fees, break-even ROAS, and max CPA using Print on Demand (POD) benchmarks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://noga1694tf-cmd.github.io/velox-tools/shopify-profit-calculator-print-on-demand.html" />
+  <style>
+:root {
+  --bg: #070b14;
+  --surface: #0f172a;
+  --surface2: #162036;
+  --border: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent2: #10b981;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+  border-bottom: 1px solid var(--border); background: rgba(7,11,20,.9);
+  position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 10;
+}
+.nav-inner {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.brand { font-weight: 800; font-size: 1.1rem; color: #fff; letter-spacing: -.02em; }
+.brand span { color: var(--accent2); }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: .92rem; }
+.nav-links a { color: var(--muted); }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 10px; color: #fff; }
+.sub { color: var(--muted); font-size: 1.02rem; margin: 0 0 26px; max-width: 760px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+}
+.card h2, .card h3 { margin-top: 0; color: #fff; }
+.badge {
+  display: inline-block; font-size: .74rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .05em; padding: 4px 9px; border-radius: 999px;
+  background: rgba(56,189,248,.12); color: var(--accent); margin-bottom: 10px;
+}
+.badge.green { background: rgba(16,185,129,.14); color: var(--accent2); }
+label { display: block; font-size: .88rem; color: var(--muted); margin: 12px 0 6px; font-weight: 600; }
+input, textarea, select {
+  width: 100%; background: var(--surface2); border: 1px solid var(--border);
+  color: #fff; border-radius: 10px; padding: 10px 12px; font: inherit;
+}
+textarea { min-height: 140px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9rem; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #03111c; font-weight: 700; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: .95rem; margin-top: 14px;
+}
+.btn.secondary {
+  background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+}
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 18px; }
+.kpi {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+}
+.kpi .k-label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.kpi .k-val { font-size: 1.45rem; font-weight: 800; color: #fff; margin-top: 4px; }
+.kpi .k-val.pos { color: var(--accent2); }
+.kpi .k-val.neg { color: #f87171; }
+.cta-box {
+  margin-top: 26px; padding: 20px 22px; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(56,189,248,.12), rgba(16,185,129,.12));
+  border: 1px solid rgba(56,189,248,.35); display: flex; justify-content: space-between;
+  align-items: center; gap: 18px; flex-wrap: wrap;
+}
+.cta-box p { margin: 4px 0 0; color: var(--muted); font-size: .93rem; }
+pre {
+  background: #04070e; border: 1px solid var(--border); border-radius: 10px;
+  padding: 14px; overflow-x: auto; font-size: .86rem; color: #cbd5e1;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chip {
+  padding: 6px 11px; border-radius: 999px; background: var(--surface2);
+  border: 1px solid var(--border); font-size: .85rem; color: var(--text);
+}
+footer {
+  border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem;
+  padding: 26px 20px; text-align: center;
+}
+</style>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Shopify Print on Demand (POD) Profit Margin, ROAS & Break-Even CPA Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any"}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">Velox<span>Tools</span></a>
+      <nav class="nav-links">
+        <a href="./email-list-cleaner.html">Email Cleaner</a>
+        <a href="./shopify-profit-calculator.html">Shopify Profit</a>
+        <a href="./domain-name-generator.html">Domain Generator</a>
+        <a href="./json-csv-markdown-converter.html">JSON / CSV / MD</a>
+        <a href="./llms-txt-generator.html">llms.txt</a>
+        <a href="./saas-mrr-calculator.html">SaaS MRR</a>
+        <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Bulk APIs ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+          <span class="badge green">Ecommerce Profit &amp; ROAS Tool</span>
+          <h1>Shopify Print on Demand (POD) Profit Margin, ROAS & Break-Even CPA Calculator</h1>
+          <p class="sub">Enter your selling price, COGS, shipping, Shopify fee rate, and ad CPA to instantly compute true net margin, break-even ROAS, and monthly profit.</p>
+          <div class="card">
+            <div class="row">
+              <div><label>Selling Price ($)</label><input id="price" type="number" step="0.5" value="34" oninput="calc()"></div>
+              <div><label>Product Cost / COGS ($)</label><input id="cogs" type="number" step="0.5" value="14" oninput="calc()"></div>
+              <div><label>Shipping &amp; Packaging ($)</label><input id="ship" type="number" step="0.5" value="5" oninput="calc()"></div>
+              <div><label>Ad Cost per Order / CPA ($)</label><input id="cpa" type="number" step="0.5" value="10" oninput="calc()"></div>
+              <div><label>Payment Fee (%)</label><input id="feePct" type="number" step="0.1" value="2.9" oninput="calc()"></div>
+              <div><label>Discount (%)</label><input id="disc" type="number" step="1" value="0" oninput="calc()"></div>
+              <div><label>Monthly Orders</label><input id="orders" type="number" step="10" value="300" oninput="calc()"></div>
+            </div>
+            <div class="kpi-grid" id="outKpis"></div>
+          </div>
+          
+      <div class="card" style="margin-top:20px">
+        <h2>Print on Demand (POD) Ecommerce Benchmarks (2026)</h2>
+        <div class="kpi-grid">
+          <div class="kpi"><div class="k-label">Typical Net Margin</div><div class="k-val pos">12% – 25%</div></div>
+          <div class="kpi"><div class="k-label">Typical AOV</div><div class="k-val">$30 – $55</div></div>
+          <div class="kpi"><div class="k-label">Default Model Price</div><div class="k-val">$34</div></div>
+        </div>
+        <p style="margin-top:14px;color:var(--muted)"><strong>Optimization Playbook:</strong> POD base costs are higher than bulk inventory—focus on niche designs with organic TikTok/Pinterest traffic.</p>
+      </div>
+          <div class="cta-box">
+            <div>
+              <strong>Want to spy competitor Shopify bestsellers, discounts &amp; installed apps automatically?</strong>
+              <p>Run <em>Shopify Store, Products &amp; Bestsellers Intelligence</em> on Apify ($1.50 / 1,000 products, zero proxies).</p>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" style="margin-top:0" href="https://apify.com/velox_labs/shopify-store-bestsellers-analyzer" target="_blank" rel="noopener">Analyze Shopify Stores ↗</a>
+              <a class="btn secondary" style="margin-top:0" href="https://www.shopify.com/" target="_blank" rel="noopener">Start a Shopify Store ($1/mo trial)</a>
+            </div>
+          </div>
+          <div class="card" style="margin-top:20px">
+            <h3>Explore Niche Calculators</h3>
+            <div class="chips">
+              <a class="chip" href="./shopify-profit-calculator.html">General Shopify</a>
+              <a class="chip" href="./shopify-profit-calculator-dropshipping.html">Dropshipping</a><a class="chip" href="./shopify-profit-calculator-apparel.html">Apparel & Streetwear</a><a class="chip" href="./shopify-profit-calculator-beauty-skincare.html">Beauty & Skincare</a><a class="chip" href="./shopify-profit-calculator-supplements.html">Supplements & Wellness</a><a class="chip" href="./shopify-profit-calculator-pets.html">Pet Products & Accessories</a><a class="chip" href="./shopify-profit-calculator-jewelry.html">Jewelry & Watches</a><a class="chip" href="./shopify-profit-calculator-home-decor.html">Home Decor & Lighting</a><a class="chip" href="./shopify-profit-calculator-fitness.html">Fitness Gear & Equipment</a><a class="chip" href="./shopify-profit-calculator-electronics.html">Consumer Tech & Gadgets</a><a class="chip" href="./shopify-profit-calculator-print-on-demand.html">Print on Demand (POD)</a><a class="chip" href="./shopify-profit-calculator-coffee-food.html">Specialty Coffee & DTC Food</a><a class="chip" href="./shopify-profit-calculator-digital-products.html">Digital Products & Templates</a>
+            </div>
+          </div>
+          <script>
+            function calc() {
+              const price = +document.getElementById('price').value || 0;
+              const disc = (+document.getElementById('disc').value || 0) / 100;
+              const rev = price * (1 - disc);
+              const cogs = +document.getElementById('cogs').value || 0;
+              const ship = +document.getElementById('ship').value || 0;
+              const cpa = +document.getElementById('cpa').value || 0;
+              const feePct = (+document.getElementById('feePct').value || 0) / 100;
+              const orders = +document.getElementById('orders').value || 0;
+              const fee = rev > 0 ? (rev * feePct + 0.30) : 0;
+              const grossBeforeAds = rev - cogs - ship - fee;
+              const net = grossBeforeAds - cpa;
+              const margin = rev > 0 ? (net / rev) * 100 : 0;
+              const beRoas = grossBeforeAds > 0 ? (rev / grossBeforeAds) : 0;
+              const actualRoas = cpa > 0 ? (rev / cpa) : 0;
+              const monthlyNet = net * orders;
+              document.getElementById('outKpis').innerHTML = [
+                ['Net Profit / Order', '$' + net.toFixed(2), net >= 0 ? 'pos' : 'neg'],
+                ['Net Margin', margin.toFixed(1) + '%', margin >= 15 ? 'pos' : (margin < 0 ? 'neg' : '')],
+                ['Break-Even CPA', '$' + Math.max(0, grossBeforeAds).toFixed(2), ''],
+                ['Break-Even ROAS', beRoas > 0 ? beRoas.toFixed(2) + 'x' : 'N/A', ''],
+                ['Current ROAS', actualRoas > 0 ? actualRoas.toFixed(2) + 'x' : 'Organic', actualRoas >= beRoas ? 'pos' : 'neg'],
+                ['Shopify Fee / Order', '$' + fee.toFixed(2), ''],
+                ['Monthly Net Profit', '$' + monthlyNet.toLocaleString(undefined,{maximumFractionDigits:0}), monthlyNet >= 0 ? 'pos' : 'neg']
+              ].map(([l,v,c]) => '<div class="kpi"><div class="k-label">'+l+'</div><div class="k-val '+c+'">'+v+'</div></div>').join('');
+            }
+            calc();
+          </script>
+        
+  </main>
+  <footer>
+    Built by <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Velox Labs</a> · 100% browser-side free utilities · Need bulk cloud automation? Explore our <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Apify Actors &amp; MCP Suite</a>.
+  </footer>
+</body>
+</html>
