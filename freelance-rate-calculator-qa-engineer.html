@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelance QA Automation Engineer Hourly Rate & Salary Calculator | Velox Tools</title>
+  <meta name="description" content="Calculate the exact freelance hourly rate, day rate, and monthly retainer needed as a QA Automation Engineer after taxes, unpaid PTO, and business overhead." />
+  <link rel="canonical" href="https://noga1694tf-cmd.github.io/velox-tools/freelance-rate-calculator-qa-engineer.html" />
+  <meta property="og:title" content="Freelance QA Automation Engineer Hourly Rate & Salary Calculator | Velox Tools" />
+  <meta property="og:description" content="Calculate the exact freelance hourly rate, day rate, and monthly retainer needed as a QA Automation Engineer after taxes, unpaid PTO, and business overhead." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://noga1694tf-cmd.github.io/velox-tools/freelance-rate-calculator-qa-engineer.html" />
+  <style>
+:root {
+  --bg: #070b14;
+  --surface: #0f172a;
+  --surface2: #162036;
+  --border: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent2: #10b981;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav {
+  border-bottom: 1px solid var(--border); background: rgba(7,11,20,.92);
+  position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 10;
+}
+.nav-inner {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.brand { font-weight: 800; font-size: 1.1rem; color: #fff; letter-spacing: -.02em; }
+.brand span { color: var(--accent2); }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: .92rem; }
+.nav-links a { color: var(--muted); }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 10px; color: #fff; }
+.sub { color: var(--muted); font-size: 1.02rem; margin: 0 0 26px; max-width: 780px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+}
+.card h2, .card h3 { margin-top: 0; color: #fff; }
+.badge {
+  display: inline-block; font-size: .74rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .05em; padding: 4px 9px; border-radius: 999px;
+  background: rgba(56,189,248,.12); color: var(--accent); margin-bottom: 10px;
+}
+.badge.green { background: rgba(16,185,129,.14); color: var(--accent2); }
+label { display: block; font-size: .88rem; color: var(--muted); margin: 12px 0 6px; font-weight: 600; }
+input, textarea, select {
+  width: 100%; background: var(--surface2); border: 1px solid var(--border);
+  color: #fff; border-radius: 10px; padding: 10px 12px; font: inherit;
+}
+textarea { min-height: 140px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .9rem; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #03111c; font-weight: 700; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: .95rem; margin-top: 14px;
+}
+.btn.secondary {
+  background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+}
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 18px; }
+.kpi {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+}
+.kpi .k-label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.kpi .k-val { font-size: 1.45rem; font-weight: 800; color: #fff; margin-top: 4px; }
+.kpi .k-val.pos { color: var(--accent2); }
+.kpi .k-val.neg { color: #f87171; }
+.cta-box {
+  margin-top: 26px; padding: 20px 22px; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(56,189,248,.12), rgba(16,185,129,.12));
+  border: 1px solid rgba(56,189,248,.35); display: flex; justify-content: space-between;
+  align-items: center; gap: 18px; flex-wrap: wrap;
+}
+.cta-box p { margin: 4px 0 0; color: var(--muted); font-size: .93rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chip {
+  padding: 6px 11px; border-radius: 999px; background: var(--surface2);
+  border: 1px solid var(--border); font-size: .85rem; color: var(--text);
+}
+footer {
+  border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem;
+  padding: 26px 20px; text-align: center;
+}
+</style>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Freelance QA Automation Engineer Hourly Rate & Salary Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any"}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">Velox<span>Tools</span></a>
+      <nav class="nav-links">
+        <a href="./email-list-cleaner.html">Email Cleaner</a>
+        <a href="./shopify-profit-calculator.html">Shopify Profit</a>
+        <a href="./domain-name-generator.html">Domains</a>
+        <a href="./json-csv-markdown-converter.html">JSON/CSV/MD</a>
+        <a href="./llms-txt-generator.html">llms.txt</a>
+        <a href="./saas-mrr-calculator.html">SaaS MRR</a>
+        <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Bulk APIs ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+          <span class="badge">Freelance Rate Benchmark</span>
+          <h1>Freelance QA Automation Engineer Hourly Rate & Salary Calculator</h1>
+          <p class="sub">Convert your target annual take-home income into an accurate freelance hourly rate, day rate, and monthly retainer—accounting for self-employment tax and non-billable time.</p>
+          <div class="card">
+            <div class="row">
+              <div><label>Target Annual Take-Home ($)</label><input id="target" type="number" step="1000" value="95000" oninput="calcRate()"></div>
+              <div><label>Billable Hours / Year</label><input id="hrs" type="number" step="50" value="1250" oninput="calcRate()"></div>
+              <div><label>Effective Tax Rate (%)</label><input id="tax" type="number" step="1" value="26" oninput="calcRate()"></div>
+              <div><label>Annual Overhead / Tools ($)</label><input id="ovh" type="number" step="500" value="4500" oninput="calcRate()"></div>
+            </div>
+            <div class="kpi-grid" id="rateKpis"></div>
+          </div>
+          <div class="card" style="margin-top:20px">
+            <h2>QA Automation Engineer Market Range (2026)</h2>
+            <div class="kpi-grid"><div class="kpi"><div class="k-label">Typical Market Rate</div><div class="k-val pos">$55 – $125 / hr</div></div></div>
+            <p style="margin-top:14px;color:var(--muted)"><strong>Pricing Tip:</strong> Playwright/CI test-suite setup plus ongoing regression maintenance is a sticky B2B retainer.</p>
+          </div>
+          <div class="cta-box">
+            <div><strong>Prospecting B2B clients as a QA Automation Engineer?</strong><p>Extract MX-verified emails, tech stacks, and SEO audits from prospect domains automatically ($2.50 / 1,000 domains).</p></div>
+            <a class="btn" style="margin-top:0" href="https://apify.com/velox_labs/website-contact-tech-enricher" target="_blank" rel="noopener">Enrich Prospect Domains ↗</a>
+          </div>
+          <div class="card" style="margin-top:20px"><h3>Other Freelance Rate Calculators</h3><div class="chips"><a class="chip" href="./freelance-rate-calculator-software-engineer.html">Software Engineer</a><a class="chip" href="./freelance-rate-calculator-ai-engineer.html">AI / LLM Engineer</a><a class="chip" href="./freelance-rate-calculator-data-scientist.html">Data Scientist</a><a class="chip" href="./freelance-rate-calculator-devops-engineer.html">DevOps / Cloud Engineer</a><a class="chip" href="./freelance-rate-calculator-product-manager.html">Fractional Product Manager</a><a class="chip" href="./freelance-rate-calculator-ux-designer.html">UX / Product Designer</a><a class="chip" href="./freelance-rate-calculator-seo-specialist.html">Technical SEO Consultant</a><a class="chip" href="./freelance-rate-calculator-shopify-developer.html">Shopify Developer</a><a class="chip" href="./freelance-rate-calculator-copywriter.html">Direct-Response Copywriter</a><a class="chip" href="./freelance-rate-calculator-video-editor.html">YouTube & Short-Form Video Editor</a><a class="chip" href="./freelance-rate-calculator-ppc-media-buyer.html">PPC / Paid Ads Media Buyer</a><a class="chip" href="./freelance-rate-calculator-cybersecurity-analyst.html">Cybersecurity / Pentest Consultant</a><a class="chip" href="./freelance-rate-calculator-mobile-developer.html">iOS / Android Mobile Developer</a><a class="chip" href="./freelance-rate-calculator-cloud-architect.html">AWS / GCP Cloud Architect</a><a class="chip" href="./freelance-rate-calculator-virtual-assistant.html">Executive Virtual Assistant</a><a class="chip" href="./freelance-rate-calculator-social-media-manager.html">Social Media Manager</a><a class="chip" href="./freelance-rate-calculator-email-marketer.html">Klaviyo & Email Marketing Specialist</a><a class="chip" href="./freelance-rate-calculator-automation-engineer.html">n8n / Make / AI Automation Engineer</a><a class="chip" href="./freelance-rate-calculator-qa-engineer.html">QA Automation Engineer</a><a class="chip" href="./freelance-rate-calculator-growth-marketer.html">B2B Growth & Outbound Marketer</a></div></div>
+          <script>
+            function calcRate(){
+              const target = +document.getElementById('target').value || 0;
+              const hrs = Math.max(1, +document.getElementById('hrs').value || 1);
+              const tax = Math.min(0.85, (+document.getElementById('tax').value || 0) / 100);
+              const ovh = +document.getElementById('ovh').value || 0;
+              const grossNeeded = (target / (1 - tax)) + ovh;
+              const hourly = grossNeeded / hrs;
+              const dayRate = hourly * 8;
+              const retainer = grossNeeded / 12;
+              document.getElementById('rateKpis').innerHTML = [
+                ['Min Hourly Rate', '$' + Math.ceil(hourly) + '/hr', 'pos'],
+                ['Day Rate (8h)', '$' + Math.ceil(dayRate).toLocaleString(), 'pos'],
+                ['Monthly Gross Target', '$' + Math.ceil(retainer).toLocaleString(), ''],
+                ['Annual Gross Billing', '$' + Math.ceil(grossNeeded).toLocaleString(), '']
+              ].map(([l,v,c]) => '<div class="kpi"><div class="k-label">'+l+'</div><div class="k-val '+c+'">'+v+'</div></div>').join('');
+            }
+            calcRate();
+          </script>
+        
+  </main>
+  <footer>
+    Built by <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Velox Labs</a> · 61 free browser-side utilities · Need bulk cloud automation? Explore our <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">5 Apify Actors &amp; MCP Suite</a>.
+  </footer>
+</body>
+</html>

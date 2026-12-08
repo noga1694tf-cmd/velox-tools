@@ -30,7 +30,7 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .nav {
-  border-bottom: 1px solid var(--border); background: rgba(7,11,20,.9);
+  border-bottom: 1px solid var(--border); background: rgba(7,11,20,.92);
   position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 10;
 }
 .nav-inner {
@@ -44,7 +44,7 @@ a:hover { text-decoration: underline; }
 .nav-links a:hover { color: #fff; text-decoration: none; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
 h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.2; margin: 0 0 10px; color: #fff; }
-.sub { color: var(--muted); font-size: 1.02rem; margin: 0 0 26px; max-width: 760px; }
+.sub { color: var(--muted); font-size: 1.02rem; margin: 0 0 26px; max-width: 780px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
@@ -87,10 +87,6 @@ textarea { min-height: 140px; font-family: ui-monospace, SFMono-Regular, Consola
   align-items: center; gap: 18px; flex-wrap: wrap;
 }
 .cta-box p { margin: 4px 0 0; color: var(--muted); font-size: .93rem; }
-pre {
-  background: #04070e; border: 1px solid var(--border); border-radius: 10px;
-  padding: 14px; overflow-x: auto; font-size: .86rem; color: #cbd5e1;
-}
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .chip {
   padding: 6px 11px; border-radius: 999px; background: var(--surface2);
@@ -111,8 +107,8 @@ footer {
       <nav class="nav-links">
         <a href="./email-list-cleaner.html">Email Cleaner</a>
         <a href="./shopify-profit-calculator.html">Shopify Profit</a>
-        <a href="./domain-name-generator.html">Domain Generator</a>
-        <a href="./json-csv-markdown-converter.html">JSON / CSV / MD</a>
+        <a href="./domain-name-generator.html">Domains</a>
+        <a href="./json-csv-markdown-converter.html">JSON/CSV/MD</a>
         <a href="./llms-txt-generator.html">llms.txt</a>
         <a href="./saas-mrr-calculator.html">SaaS MRR</a>
         <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Bulk APIs ↗</a>
@@ -139,10 +135,7 @@ footer {
         <textarea id="convOut" readonly></textarea>
       </div>
       <div class="cta-box">
-        <div>
-          <strong>Need to convert PDF invoices &amp; reports into clean LLM Markdown automatically?</strong>
-          <p>Run <em>PDF to Clean Markdown, Text &amp; Tables Extractor</em> on Apify ($2.00 / 1,000 PDFs, RAG &amp; MCP ready).</p>
-        </div>
+        <div><strong>Need to convert PDF invoices &amp; reports into clean LLM Markdown automatically?</strong><p>Run <em>PDF to Clean Markdown, Text &amp; Tables Extractor</em> on Apify ($2.00 / 1,000 PDFs, RAG &amp; MCP ready).</p></div>
         <a class="btn" style="margin-top:0" href="https://apify.com/velox_labs/pdf-to-markdown-tables-extractor" target="_blank" rel="noopener">Extract PDFs to Markdown ↗</a>
       </div>
       <script>
@@ -174,7 +167,7 @@ footer {
     
   </main>
   <footer>
-    Built by <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Velox Labs</a> · 100% browser-side free utilities · Need bulk cloud automation? Explore our <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Apify Actors &amp; MCP Suite</a>.
+    Built by <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">Velox Labs</a> · 61 free browser-side utilities · Need bulk cloud automation? Explore our <a href="https://apify.com/velox_labs" target="_blank" rel="noopener">5 Apify Actors &amp; MCP Suite</a>.
   </footer>
 </body>
 </html>
